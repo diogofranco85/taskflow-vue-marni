@@ -23,7 +23,7 @@
       </li>
     </ul>
   <p class="text-sm text-gray-500">Total de tarefas: {{ tasks.length }}</p>
-  <p class="text-sm text-gray-500 my-4">Desenvolvido por <a href="https://github.com/diogofranco85/taskflow" target="_blank" class="text-blue-500">Marni da Cruz</a></p>
+  <p class="text-sm text-gray-500 my-4">Desenvolvido por <a href="https://github.com/diogofranco85/taskflow-vue-marni" target="_blank" class="text-blue-500">Marni da Cruz</a></p>
   </div>
 </div>
 
